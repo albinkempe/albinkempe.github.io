@@ -5,7 +5,7 @@
 
 <section class="hero" aria-labelledby="hero-title">
 	<h1 id="hero-title">Albin Kempe</h1>
-	<p class="role">Solution Architect</p>
+	<p class="role">Solution Architect | Data & Analytics</p>
 	<a
 		class="linkedin-link"
 		href="https://www.linkedin.com/in/albinkempe"
